@@ -19,9 +19,11 @@ I am an experienced developer specializing in the following technologies:
 📌 **Let’s grow together!** 🚀  
 
 ## 📊 My Stats:
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nigmatullayev001&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nigmatullayev001&show_icons=true&theme=tokyonight) ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Nigmatullayev001&layout=compact&theme=tokyonight)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Nigmatullayev001&layout=compact&theme=tokyonight)
+---
+
+🎮 [Ping Pong o‘ynash](https://Nigmatullayev001.github.io/ping-pong/)
 
 ---
 
